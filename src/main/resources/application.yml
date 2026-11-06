@@ -11,3 +11,10 @@ spring:
   h2:
     console:
       enabled: true
+  ai:
+    openai:
+      api-key: {api}
+      image:
+        options:
+          model: gpt-image-1-mini
+          size: 1024x1024
