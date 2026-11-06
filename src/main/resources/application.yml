@@ -13,8 +13,11 @@ spring:
       enabled: true
   ai:
     openai:
-      api-key: {api}
+      api-key: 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
       image:
         options:
           model: gpt-image-1-mini
           size: 1024x1024
+  jwt:
+    issuer: ajufresh@gmail.com
+    secret_key: study-springboot
